@@ -1,0 +1,27 @@
+GERADOR DE CRACHÁ CD04 – FLV | PACOTE PWA
+
+CONTEÚDO
+- index.html: aplicativo
+- manifest.webmanifest: identificação e configurações de instalação
+- sw.js: cache do aplicativo e suporte offline básico
+- icons/: ícones Android
+
+COMO COLOCAR NO ANDROID
+1. Publique TODOS os arquivos e pastas deste pacote em um endereço HTTPS.
+   Exemplos: hospedagem própria, GitHub Pages ou Netlify.
+2. Não renomeie nem separe os arquivos. O index.html, manifest.webmanifest,
+   sw.js e a pasta icons devem permanecer juntos.
+3. Abra o endereço HTTPS no Google Chrome do Android.
+4. Use "Instalar app" se o botão aparecer; alternativamente, menu ⋮ > Instalar app
+   ou "Adicionar à tela inicial".
+5. Abra pelo novo ícone.
+
+IMPORTANTE
+- Um PWA não instala diretamente ao abrir o HTML local (file://). Ele precisa
+  ser servido por HTTPS (ou localhost durante desenvolvimento).
+- O app shell fica em cache. A biblioteca QR Code externa é armazenada em cache
+  quando o navegador consegue carregá-la durante a instalação/primeiro acesso.
+- O QR Code contém matrícula e senha. Compartilhe o crachá somente com o
+  colaborador correspondente e evite expor a imagem em grupos.
+- O PWA não envia dados para um servidor próprio; o processamento é feito no
+  navegador, conforme o HTML original.
